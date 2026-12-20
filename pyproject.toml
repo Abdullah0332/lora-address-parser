@@ -7,7 +7,7 @@ name = "lora-address-parser"
 version = "0.1.0"
 description = "Parse messy postal addresses into JSON fields: synthetic data, a rule-based baseline and LoRA fine-tuning."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = "MIT"
 authors = [{ name = "Muhammad Abdullah Khan" }]
 dependencies = []

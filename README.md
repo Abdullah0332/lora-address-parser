@@ -128,7 +128,7 @@ Plus full-record exact match: all seven fields right.
 
 ## How to run
 
-Python 3.10 or newer. The generator, the baseline and the evaluation of the baseline use only
+Python 3.11 or newer. The generator, the baseline and the evaluation of the baseline use only
 the standard library.
 
 ```bash
@@ -181,7 +181,7 @@ pytest -q
 the text), the baseline (hand-written addresses per country, plus a score floor on generated
 data), the metric, prompt building and output parsing, and the label masking in
 `train_lora.encode_example` using a stand-in tokenizer. None of them need torch.
-`.github/workflows/tests.yml` runs the same command on Python 3.10 and 3.12. Both jobs passed on 20 December 2026.
+`.github/workflows/tests.yml` runs the same command on Python 3.11 and 3.15. Both jobs passed on 20 December 2026.
 
 ## Results
 
@@ -253,7 +253,7 @@ What the tables show:
 | LoRA training (`train_lora.py`) | written, never executed | `pip install -r requirements-train.txt` (several GB), download of the base model from Hugging Face (about 1 GB), a GPU or Apple Silicon. Training time is not measured. |
 | Base model evaluation, "before" (`evaluate --predictor hf`) | written, never executed | same packages and model download; 2,000 greedy generations |
 | Fine-tuned evaluation, "after" (`evaluate --predictor hf --adapter ...`) | written, never executed | a trained adapter |
-| Python 3.10 and 3.12 | not tested locally | the tests were run on Python 3.13.9 only |
+| Python 3.12 and 3.14 | not tested | the tests ran on 3.11 and 3.15 (GitHub Actions) and 3.13.9 (locally) |
 
 Because the training script has not run, expect to fix something on first contact with real
 library versions. The parts most likely to need attention are the `TrainingArguments` names
