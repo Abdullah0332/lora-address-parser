@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+node_modules/
+
+# Recreate with: python -m address_parser.generator
+data/*.jsonl
+
+outputs/
+
+.env
+.DS_Store
+.idea/
+.vscode/

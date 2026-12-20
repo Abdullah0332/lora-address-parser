@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lora-address-parser"
+version = "0.1.0"
+description = "Parse messy postal addresses into JSON fields: synthetic data, a rule-based baseline and LoRA fine-tuning."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Muhammad Abdullah Khan" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+train = [
+    "torch>=2.2",
+    "transformers>=4.46",
+    "peft>=0.13",
+    "accelerate>=1.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

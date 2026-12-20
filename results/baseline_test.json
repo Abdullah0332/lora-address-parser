@@ -1,0 +1,1323 @@
+{
+  "predictor": "baseline",
+  "data": "data/test.jsonl",
+  "records": 2000,
+  "full_record_accuracy": 0.9145,
+  "fields": {
+    "street": {
+      "accuracy": 0.9195,
+      "present": 2000,
+      "accuracy_present": 0.9195
+    },
+    "house_number": {
+      "accuracy": 0.9525,
+      "present": 2000,
+      "accuracy_present": 0.9525
+    },
+    "unit": {
+      "accuracy": 1.0,
+      "present": 369,
+      "accuracy_present": 1.0
+    },
+    "postal_code": {
+      "accuracy": 0.997,
+      "present": 1905,
+      "accuracy_present": 0.9995
+    },
+    "city": {
+      "accuracy": 0.971,
+      "present": 2000,
+      "accuracy_present": 0.971
+    },
+    "state": {
+      "accuracy": 0.9965,
+      "present": 295,
+      "accuracy_present": 0.9763
+    },
+    "country": {
+      "accuracy": 1.0,
+      "present": 1021,
+      "accuracy_present": 1.0
+    }
+  },
+  "invalid_output_rate": 0.0,
+  "by_locale": {
+    "AT": {
+      "records": 165,
+      "full_record_accuracy": 0.9576,
+      "fields": {
+        "street": {
+          "accuracy": 0.9576,
+          "present": 165,
+          "accuracy_present": 0.9576
+        },
+        "house_number": {
+          "accuracy": 0.9818,
+          "present": 165,
+          "accuracy_present": 0.9818
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 33,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 1.0,
+          "present": 159,
+          "accuracy_present": 1.0
+        },
+        "city": {
+          "accuracy": 0.9818,
+          "present": 165,
+          "accuracy_present": 0.9818
+        },
+        "state": {
+          "accuracy": 1.0,
+          "present": 0,
+          "accuracy_present": null
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 82,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "CH": {
+      "records": 154,
+      "full_record_accuracy": 0.9221,
+      "fields": {
+        "street": {
+          "accuracy": 0.9221,
+          "present": 154,
+          "accuracy_present": 0.9221
+        },
+        "house_number": {
+          "accuracy": 0.9481,
+          "present": 154,
+          "accuracy_present": 0.9481
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 29,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 1.0,
+          "present": 145,
+          "accuracy_present": 1.0
+        },
+        "city": {
+          "accuracy": 0.974,
+          "present": 154,
+          "accuracy_present": 0.974
+        },
+        "state": {
+          "accuracy": 1.0,
+          "present": 0,
+          "accuracy_present": null
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 68,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "DE": {
+      "records": 695,
+      "full_record_accuracy": 0.9079,
+      "fields": {
+        "street": {
+          "accuracy": 0.9094,
+          "present": 695,
+          "accuracy_present": 0.9094
+        },
+        "house_number": {
+          "accuracy": 0.9727,
+          "present": 695,
+          "accuracy_present": 0.9727
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 156,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 1.0,
+          "present": 655,
+          "accuracy_present": 1.0
+        },
+        "city": {
+          "accuracy": 0.9784,
+          "present": 695,
+          "accuracy_present": 0.9784
+        },
+        "state": {
+          "accuracy": 1.0,
+          "present": 0,
+          "accuracy_present": null
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 361,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "FR": {
+      "records": 232,
+      "full_record_accuracy": 0.9353,
+      "fields": {
+        "street": {
+          "accuracy": 0.9353,
+          "present": 232,
+          "accuracy_present": 0.9353
+        },
+        "house_number": {
+          "accuracy": 0.9569,
+          "present": 232,
+          "accuracy_present": 0.9569
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 43,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 1.0,
+          "present": 221,
+          "accuracy_present": 1.0
+        },
+        "city": {
+          "accuracy": 0.9698,
+          "present": 232,
+          "accuracy_present": 0.9698
+        },
+        "state": {
+          "accuracy": 1.0,
+          "present": 0,
+          "accuracy_present": null
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 120,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "GB": {
+      "records": 279,
+      "full_record_accuracy": 0.9104,
+      "fields": {
+        "street": {
+          "accuracy": 0.9211,
+          "present": 279,
+          "accuracy_present": 0.9211
+        },
+        "house_number": {
+          "accuracy": 0.9247,
+          "present": 279,
+          "accuracy_present": 0.9247
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 43,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 1.0,
+          "present": 261,
+          "accuracy_present": 1.0
+        },
+        "city": {
+          "accuracy": 0.9749,
+          "present": 279,
+          "accuracy_present": 0.9749
+        },
+        "state": {
+          "accuracy": 1.0,
+          "present": 0,
+          "accuracy_present": null
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 142,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "NL": {
+      "records": 180,
+      "full_record_accuracy": 0.9333,
+      "fields": {
+        "street": {
+          "accuracy": 0.9333,
+          "present": 180,
+          "accuracy_present": 0.9333
+        },
+        "house_number": {
+          "accuracy": 0.9722,
+          "present": 180,
+          "accuracy_present": 0.9722
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 0,
+          "accuracy_present": null
+        },
+        "postal_code": {
+          "accuracy": 1.0,
+          "present": 175,
+          "accuracy_present": 1.0
+        },
+        "city": {
+          "accuracy": 0.9889,
+          "present": 180,
+          "accuracy_present": 0.9889
+        },
+        "state": {
+          "accuracy": 1.0,
+          "present": 0,
+          "accuracy_present": null
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 84,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "US": {
+      "records": 295,
+      "full_record_accuracy": 0.878,
+      "fields": {
+        "street": {
+          "accuracy": 0.8983,
+          "present": 295,
+          "accuracy_present": 0.8983
+        },
+        "house_number": {
+          "accuracy": 0.9017,
+          "present": 295,
+          "accuracy_present": 0.9017
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 65,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 0.9797,
+          "present": 289,
+          "accuracy_present": 0.9965
+        },
+        "city": {
+          "accuracy": 0.9322,
+          "present": 295,
+          "accuracy_present": 0.9322
+        },
+        "state": {
+          "accuracy": 0.9763,
+          "present": 295,
+          "accuracy_present": 0.9763
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 164,
+          "accuracy_present": 1.0
+        }
+      }
+    }
+  },
+  "by_layout": {
+    "comma": {
+      "records": 794,
+      "full_record_accuracy": 0.9962,
+      "fields": {
+        "street": {
+          "accuracy": 0.9962,
+          "present": 794,
+          "accuracy_present": 0.9962
+        },
+        "house_number": {
+          "accuracy": 0.9962,
+          "present": 794,
+          "accuracy_present": 0.9962
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 131,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 0.9962,
+          "present": 759,
+          "accuracy_present": 1.0
+        },
+        "city": {
+          "accuracy": 0.9962,
+          "present": 794,
+          "accuracy_present": 0.9962
+        },
+        "state": {
+          "accuracy": 0.9962,
+          "present": 121,
+          "accuracy_present": 0.9752
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 407,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "multiline": {
+      "records": 797,
+      "full_record_accuracy": 0.995,
+      "fields": {
+        "street": {
+          "accuracy": 0.995,
+          "present": 797,
+          "accuracy_present": 0.995
+        },
+        "house_number": {
+          "accuracy": 0.995,
+          "present": 797,
+          "accuracy_present": 0.995
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 162,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 0.9987,
+          "present": 754,
+          "accuracy_present": 1.0
+        },
+        "city": {
+          "accuracy": 0.995,
+          "present": 797,
+          "accuracy_present": 0.995
+        },
+        "state": {
+          "accuracy": 0.9987,
+          "present": 112,
+          "accuracy_present": 0.9911
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 398,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "single_line": {
+      "records": 409,
+      "full_record_accuracy": 0.599,
+      "fields": {
+        "street": {
+          "accuracy": 0.6235,
+          "present": 409,
+          "accuracy_present": 0.6235
+        },
+        "house_number": {
+          "accuracy": 0.7848,
+          "present": 409,
+          "accuracy_present": 0.7848
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 76,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 0.9951,
+          "present": 392,
+          "accuracy_present": 0.9974
+        },
+        "city": {
+          "accuracy": 0.8753,
+          "present": 409,
+          "accuracy_present": 0.8753
+        },
+        "state": {
+          "accuracy": 0.9927,
+          "present": 62,
+          "accuracy_present": 0.9516
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 216,
+          "accuracy_present": 1.0
+        }
+      }
+    }
+  },
+  "by_layout_and_difficulty": {
+    "comma, hard noise": {
+      "records": 336,
+      "full_record_accuracy": 0.9911,
+      "fields": {
+        "street": {
+          "accuracy": 0.9911,
+          "present": 336,
+          "accuracy_present": 0.9911
+        },
+        "house_number": {
+          "accuracy": 0.9911,
+          "present": 336,
+          "accuracy_present": 0.9911
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 58,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 0.9911,
+          "present": 301,
+          "accuracy_present": 1.0
+        },
+        "city": {
+          "accuracy": 0.9911,
+          "present": 336,
+          "accuracy_present": 0.9911
+        },
+        "state": {
+          "accuracy": 0.9911,
+          "present": 45,
+          "accuracy_present": 0.9333
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 170,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "comma, no hard noise": {
+      "records": 458,
+      "full_record_accuracy": 1.0,
+      "fields": {
+        "street": {
+          "accuracy": 1.0,
+          "present": 458,
+          "accuracy_present": 1.0
+        },
+        "house_number": {
+          "accuracy": 1.0,
+          "present": 458,
+          "accuracy_present": 1.0
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 73,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 1.0,
+          "present": 458,
+          "accuracy_present": 1.0
+        },
+        "city": {
+          "accuracy": 1.0,
+          "present": 458,
+          "accuracy_present": 1.0
+        },
+        "state": {
+          "accuracy": 1.0,
+          "present": 76,
+          "accuracy_present": 1.0
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 237,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "multiline, hard noise": {
+      "records": 331,
+      "full_record_accuracy": 0.9879,
+      "fields": {
+        "street": {
+          "accuracy": 0.9879,
+          "present": 331,
+          "accuracy_present": 0.9879
+        },
+        "house_number": {
+          "accuracy": 0.9879,
+          "present": 331,
+          "accuracy_present": 0.9879
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 70,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 0.997,
+          "present": 288,
+          "accuracy_present": 1.0
+        },
+        "city": {
+          "accuracy": 0.9879,
+          "present": 331,
+          "accuracy_present": 0.9879
+        },
+        "state": {
+          "accuracy": 0.997,
+          "present": 45,
+          "accuracy_present": 0.9778
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 163,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "multiline, no hard noise": {
+      "records": 466,
+      "full_record_accuracy": 1.0,
+      "fields": {
+        "street": {
+          "accuracy": 1.0,
+          "present": 466,
+          "accuracy_present": 1.0
+        },
+        "house_number": {
+          "accuracy": 1.0,
+          "present": 466,
+          "accuracy_present": 1.0
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 92,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 1.0,
+          "present": 466,
+          "accuracy_present": 1.0
+        },
+        "city": {
+          "accuracy": 1.0,
+          "present": 466,
+          "accuracy_present": 1.0
+        },
+        "state": {
+          "accuracy": 1.0,
+          "present": 67,
+          "accuracy_present": 1.0
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 235,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "single_line, hard noise": {
+      "records": 167,
+      "full_record_accuracy": 0.0359,
+      "fields": {
+        "street": {
+          "accuracy": 0.0958,
+          "present": 167,
+          "accuracy_present": 0.0958
+        },
+        "house_number": {
+          "accuracy": 0.479,
+          "present": 167,
+          "accuracy_present": 0.479
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 35,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 0.988,
+          "present": 150,
+          "accuracy_present": 0.9933
+        },
+        "city": {
+          "accuracy": 0.7126,
+          "present": 167,
+          "accuracy_present": 0.7126
+        },
+        "state": {
+          "accuracy": 0.982,
+          "present": 32,
+          "accuracy_present": 0.9062
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 90,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "single_line, no hard noise": {
+      "records": 242,
+      "full_record_accuracy": 0.9876,
+      "fields": {
+        "street": {
+          "accuracy": 0.9876,
+          "present": 242,
+          "accuracy_present": 0.9876
+        },
+        "house_number": {
+          "accuracy": 0.9959,
+          "present": 242,
+          "accuracy_present": 0.9959
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 41,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 1.0,
+          "present": 242,
+          "accuracy_present": 1.0
+        },
+        "city": {
+          "accuracy": 0.9876,
+          "present": 242,
+          "accuracy_present": 0.9876
+        },
+        "state": {
+          "accuracy": 1.0,
+          "present": 30,
+          "accuracy_present": 1.0
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 126,
+          "accuracy_present": 1.0
+        }
+      }
+    }
+  },
+  "by_noise": {
+    "(none)": {
+      "records": 439,
+      "full_record_accuracy": 1.0,
+      "fields": {
+        "street": {
+          "accuracy": 1.0,
+          "present": 439,
+          "accuracy_present": 1.0
+        },
+        "house_number": {
+          "accuracy": 1.0,
+          "present": 439,
+          "accuracy_present": 1.0
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 78,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 1.0,
+          "present": 439,
+          "accuracy_present": 1.0
+        },
+        "city": {
+          "accuracy": 1.0,
+          "present": 439,
+          "accuracy_present": 1.0
+        },
+        "state": {
+          "accuracy": 1.0,
+          "present": 57,
+          "accuracy_present": 1.0
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 209,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "abbreviated_street": {
+      "records": 453,
+      "full_record_accuracy": 0.9161,
+      "fields": {
+        "street": {
+          "accuracy": 0.9249,
+          "present": 453,
+          "accuracy_present": 0.9249
+        },
+        "house_number": {
+          "accuracy": 0.9448,
+          "present": 453,
+          "accuracy_present": 0.9448
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 91,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 0.9978,
+          "present": 432,
+          "accuracy_present": 1.0
+        },
+        "city": {
+          "accuracy": 0.9625,
+          "present": 453,
+          "accuracy_present": 0.9625
+        },
+        "state": {
+          "accuracy": 0.9956,
+          "present": 139,
+          "accuracy_present": 0.9856
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 240,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "compact_postal": {
+      "records": 99,
+      "full_record_accuracy": 0.9495,
+      "fields": {
+        "street": {
+          "accuracy": 0.9596,
+          "present": 99,
+          "accuracy_present": 0.9596
+        },
+        "house_number": {
+          "accuracy": 0.9596,
+          "present": 99,
+          "accuracy_present": 0.9596
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 14,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 1.0,
+          "present": 99,
+          "accuracy_present": 1.0
+        },
+        "city": {
+          "accuracy": 0.9798,
+          "present": 99,
+          "accuracy_present": 0.9798
+        },
+        "state": {
+          "accuracy": 1.0,
+          "present": 0,
+          "accuracy_present": null
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 50,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "country_prefix": {
+      "records": 111,
+      "full_record_accuracy": 0.9099,
+      "fields": {
+        "street": {
+          "accuracy": 0.9099,
+          "present": 111,
+          "accuracy_present": 0.9099
+        },
+        "house_number": {
+          "accuracy": 0.955,
+          "present": 111,
+          "accuracy_present": 0.955
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 23,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 1.0,
+          "present": 111,
+          "accuracy_present": 1.0
+        },
+        "city": {
+          "accuracy": 0.991,
+          "present": 111,
+          "accuracy_present": 0.991
+        },
+        "state": {
+          "accuracy": 1.0,
+          "present": 0,
+          "accuracy_present": null
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 111,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "extra_line": {
+      "records": 214,
+      "full_record_accuracy": 0.7897,
+      "fields": {
+        "street": {
+          "accuracy": 0.8364,
+          "present": 214,
+          "accuracy_present": 0.8364
+        },
+        "house_number": {
+          "accuracy": 0.8645,
+          "present": 214,
+          "accuracy_present": 0.8645
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 44,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 0.9953,
+          "present": 208,
+          "accuracy_present": 0.9952
+        },
+        "city": {
+          "accuracy": 0.8879,
+          "present": 214,
+          "accuracy_present": 0.8879
+        },
+        "state": {
+          "accuracy": 0.9953,
+          "present": 35,
+          "accuracy_present": 0.9714
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 109,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "extra_spaces": {
+      "records": 185,
+      "full_record_accuracy": 0.9189,
+      "fields": {
+        "street": {
+          "accuracy": 0.9243,
+          "present": 185,
+          "accuracy_present": 0.9243
+        },
+        "house_number": {
+          "accuracy": 0.9676,
+          "present": 185,
+          "accuracy_present": 0.9676
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 40,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 0.9946,
+          "present": 179,
+          "accuracy_present": 1.0
+        },
+        "city": {
+          "accuracy": 0.9622,
+          "present": 185,
+          "accuracy_present": 0.9622
+        },
+        "state": {
+          "accuracy": 0.9946,
+          "present": 23,
+          "accuracy_present": 0.9565
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 90,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "glued_number": {
+      "records": 91,
+      "full_record_accuracy": 0.9121,
+      "fields": {
+        "street": {
+          "accuracy": 0.9121,
+          "present": 91,
+          "accuracy_present": 0.9121
+        },
+        "house_number": {
+          "accuracy": 0.978,
+          "present": 91,
+          "accuracy_present": 0.978
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 20,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 1.0,
+          "present": 86,
+          "accuracy_present": 1.0
+        },
+        "city": {
+          "accuracy": 0.978,
+          "present": 91,
+          "accuracy_present": 0.978
+        },
+        "state": {
+          "accuracy": 1.0,
+          "present": 0,
+          "accuracy_present": null
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 49,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "locality_first": {
+      "records": 115,
+      "full_record_accuracy": 0.8261,
+      "fields": {
+        "street": {
+          "accuracy": 0.8261,
+          "present": 115,
+          "accuracy_present": 0.8261
+        },
+        "house_number": {
+          "accuracy": 0.8696,
+          "present": 115,
+          "accuracy_present": 0.8696
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 20,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 1.0,
+          "present": 111,
+          "accuracy_present": 1.0
+        },
+        "city": {
+          "accuracy": 0.8348,
+          "present": 115,
+          "accuracy_present": 0.8348
+        },
+        "state": {
+          "accuracy": 1.0,
+          "present": 0,
+          "accuracy_present": null
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 57,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "lower_case": {
+      "records": 161,
+      "full_record_accuracy": 0.8758,
+      "fields": {
+        "street": {
+          "accuracy": 0.8758,
+          "present": 161,
+          "accuracy_present": 0.8758
+        },
+        "house_number": {
+          "accuracy": 0.9379,
+          "present": 161,
+          "accuracy_present": 0.9379
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 28,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 1.0,
+          "present": 154,
+          "accuracy_present": 1.0
+        },
+        "city": {
+          "accuracy": 0.9627,
+          "present": 161,
+          "accuracy_present": 0.9627
+        },
+        "state": {
+          "accuracy": 0.9938,
+          "present": 21,
+          "accuracy_present": 0.9524
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 91,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "no_postal": {
+      "records": 95,
+      "full_record_accuracy": 0.7579,
+      "fields": {
+        "street": {
+          "accuracy": 0.7684,
+          "present": 95,
+          "accuracy_present": 0.7684
+        },
+        "house_number": {
+          "accuracy": 0.8105,
+          "present": 95,
+          "accuracy_present": 0.8105
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 17,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 0.9474,
+          "present": 0,
+          "accuracy_present": null
+        },
+        "city": {
+          "accuracy": 0.7579,
+          "present": 95,
+          "accuracy_present": 0.7579
+        },
+        "state": {
+          "accuracy": 0.9368,
+          "present": 6,
+          "accuracy_present": 0.0
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 59,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "recipient": {
+      "records": 625,
+      "full_record_accuracy": 0.792,
+      "fields": {
+        "street": {
+          "accuracy": 0.792,
+          "present": 625,
+          "accuracy_present": 0.792
+        },
+        "house_number": {
+          "accuracy": 0.8816,
+          "present": 625,
+          "accuracy_present": 0.8816
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 123,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 0.9952,
+          "present": 596,
+          "accuracy_present": 0.9983
+        },
+        "city": {
+          "accuracy": 0.952,
+          "present": 625,
+          "accuracy_present": 0.952
+        },
+        "state": {
+          "accuracy": 0.9952,
+          "present": 98,
+          "accuracy_present": 0.9694
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 317,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "state_name": {
+      "records": 41,
+      "full_record_accuracy": 0.8293,
+      "fields": {
+        "street": {
+          "accuracy": 0.878,
+          "present": 41,
+          "accuracy_present": 0.878
+        },
+        "house_number": {
+          "accuracy": 0.878,
+          "present": 41,
+          "accuracy_present": 0.878
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 12,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 0.9756,
+          "present": 40,
+          "accuracy_present": 1.0
+        },
+        "city": {
+          "accuracy": 0.9024,
+          "present": 41,
+          "accuracy_present": 0.9024
+        },
+        "state": {
+          "accuracy": 0.9756,
+          "present": 41,
+          "accuracy_present": 0.9756
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 22,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "transliterated": {
+      "records": 60,
+      "full_record_accuracy": 0.9,
+      "fields": {
+        "street": {
+          "accuracy": 0.9,
+          "present": 60,
+          "accuracy_present": 0.9
+        },
+        "house_number": {
+          "accuracy": 0.9333,
+          "present": 60,
+          "accuracy_present": 0.9333
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 12,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 1.0,
+          "present": 59,
+          "accuracy_present": 1.0
+        },
+        "city": {
+          "accuracy": 0.95,
+          "present": 60,
+          "accuracy_present": 0.95
+        },
+        "state": {
+          "accuracy": 1.0,
+          "present": 0,
+          "accuracy_present": null
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 37,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "typo": {
+      "records": 168,
+      "full_record_accuracy": 0.8988,
+      "fields": {
+        "street": {
+          "accuracy": 0.9048,
+          "present": 168,
+          "accuracy_present": 0.9048
+        },
+        "house_number": {
+          "accuracy": 0.9345,
+          "present": 168,
+          "accuracy_present": 0.9345
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 26,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 1.0,
+          "present": 161,
+          "accuracy_present": 1.0
+        },
+        "city": {
+          "accuracy": 0.9524,
+          "present": 168,
+          "accuracy_present": 0.9524
+        },
+        "state": {
+          "accuracy": 1.0,
+          "present": 25,
+          "accuracy_present": 1.0
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 80,
+          "accuracy_present": 1.0
+        }
+      }
+    },
+    "upper_case": {
+      "records": 240,
+      "full_record_accuracy": 0.9208,
+      "fields": {
+        "street": {
+          "accuracy": 0.925,
+          "present": 240,
+          "accuracy_present": 0.925
+        },
+        "house_number": {
+          "accuracy": 0.9667,
+          "present": 240,
+          "accuracy_present": 0.9667
+        },
+        "unit": {
+          "accuracy": 1.0,
+          "present": 45,
+          "accuracy_present": 1.0
+        },
+        "postal_code": {
+          "accuracy": 1.0,
+          "present": 224,
+          "accuracy_present": 1.0
+        },
+        "city": {
+          "accuracy": 0.9792,
+          "present": 240,
+          "accuracy_present": 0.9792
+        },
+        "state": {
+          "accuracy": 1.0,
+          "present": 34,
+          "accuracy_present": 1.0
+        },
+        "country": {
+          "accuracy": 1.0,
+          "present": 122,
+          "accuracy_present": 1.0
+        }
+      }
+    }
+  }
+}
